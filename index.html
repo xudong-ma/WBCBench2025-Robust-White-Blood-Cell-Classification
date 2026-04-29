@@ -114,6 +114,7 @@
       <div class="nav-links small">
         <a href="#about">About</a>
         <!-- <a href="#goals">Goals</a> -->
+        <a href="#paper">Paper</a>
         <a href="#important-dates">Important Dates</a>
         <a href="#eligibility">Eligibility</a>
         <a href="#registration">Registration</a>
@@ -187,6 +188,39 @@
             <li>Standardized submission schema &amp; open evaluator</li>
             <li>Main metric: macro-averaged F1</li>
           </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Challenge Paper -->
+    <section id="paper">
+      <div class="container">
+        <h2>Challenge Overview Paper</h2>
+        <div class="card">
+          <p class="small muted" style="margin-top:0;">If you use the WBCBench 2026 dataset, evaluator, or results in your work, please cite our challenge overview paper:</p>
+          <p style="font-size:17px;line-height:1.5;">
+            <strong>WBCBench 2026: A Challenge for Robust White Blood Cell Classification Under Class Imbalance and Domain Shift</strong><br>
+            <span class="small muted">Xin Tian, Xudong Ma, Tianqi Yang, Alin Achim, Bartłomiej W. Papież, Phandee Watanaboonyongcharoen, Nantheera Anantrasirichai</span><br>
+            <span class="small muted">In <em>Proc. 2026 IEEE International Symposium on Biomedical Imaging (ISBI)</em>, IEEE, 2026.</span>
+          </p>
+          <p>
+            <a class="btn" href="https://arxiv.org/abs/2604.10797" target="_blank" rel="noopener">View on arXiv</a>
+            <a class="btn secondary" href="https://arxiv.org/pdf/2604.10797" target="_blank" rel="noopener">PDF</a>
+          </p>
+          <details style="margin-top:14px;">
+            <summary style="cursor:pointer;color:#cbd7f4;">BibTeX</summary>
+            <pre class="mono" style="background:#0f1731;border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:12px;overflow:auto;font-size:13px;color:#cbd7f4;margin-top:8px;">@inproceedings{wbcbench2026,
+  author    = {Tian, Xin and Ma, Xudong and Yang, Tianqi and
+               Achim, Alin and Papie\.{z}, Bart{\l}omiej W. and
+               Watanaboonyongcharoen, Phandee and
+               Anantrasirichai, Nantheera},
+  title     = {{WBCBench 2026}: A Challenge for Robust White Blood Cell
+               Classification Under Class Imbalance and Domain Shift},
+  booktitle = {2026 IEEE International Symposium on Biomedical Imaging (ISBI)},
+  year      = {2026},
+  publisher = {IEEE},
+}</pre>
+          </details>
         </div>
       </div>
     </section>
@@ -296,17 +330,11 @@
       <div class="container">
         <h2>Registration &amp; Access</h2>
         <div class="card">
-          <p>Participation is <strong>by registration and approval</strong>. As a private Kaggle competition, access to the dataset and leaderboard submissions will be granted after you register below and your information is approved by the organizers.</p>
-          <ul>
-            <li>Please ensure you have a valid <a href="https://www.kaggle.com" target="_blank" rel="noopener">Kaggle account</a>.</li>
-            <li>Provide your <strong>Kaggle username</strong> and the <strong>email linked to your Kaggle account</strong> as your primary contact email in the registration form.</li>
-            <li>Once your registration is approved, we will email you the competition access link. Please make sure you use the same email to access Kaggle so that the invitation can be applied correctly.</li>
-          </ul>
+          <p><strong>Registration is now closed.</strong> The WBCBench 2026 challenge concluded at ISBI 2026 in London, UK on April 11, 2026.</p>
+          <p>Thank you to the <strong>241 registered teams</strong> from academia, industry, and independent research worldwide who participated. The Kaggle competition page remains available for browsing the leaderboard and reviewing the challenge protocol.</p>
           <p>
-            <span class="btn disabled">Registration (Closed)</span>
-            <a class="btn" href="https://www.kaggle.com/competitions/wbc-bench-2026" target="_blank" rel="noopener"> Our challenge on Kaggle</a>
+            <a class="btn" href="https://www.kaggle.com/competitions/wbc-bench-2026" target="_blank" rel="noopener">View challenge on Kaggle</a>
           </p>
-          <!-- <p class="small muted">Once approved, you will receive an email invitation and be able to join the private competition on Kaggle. The Kaggle link will be added here upon launch.</p> -->
         </div>
       </div>
     </section>
@@ -320,7 +348,10 @@
             The dataset comprises <strong>55,012 peripheral blood smear images</strong> across <strong>13 WBC classes</strong>. Images are provided as <strong>368×368 px JPEG</strong> files and were annotated by expert hematopathologists. The dataset is <strong>highly imbalanced</strong>, reflecting real-world prevalence: common classes (e.g., segmented neutrophils) dominate, while rare leukocytes appear only a few times.
           </p>
           <p>
-            The dataset will be made available via a dedicated <strong>Kaggle link</strong> at launch (training/validation downloadable; test set hidden for fair evaluation). Licensing will follow an appropriate open research license (e.g., <span class="mono">CC BY-NC-SA 4.0</span>) to encourage non-commercial research and reproducibility.
+            The dataset was released to participants via a dedicated <strong>Kaggle link</strong> during the challenge (training/validation downloadable; test set hidden for fair evaluation). Licensing follows an appropriate open research license (e.g., <span class="mono">CC BY-NC-SA 4.0</span>) to encourage non-commercial research and reproducibility.
+          </p>
+          <p class="small" style="margin-top:8px;padding:10px 14px;border-radius:10px;background:rgba(94,234,212,.08);border:1px solid rgba(94,234,212,.25);">
+            <strong>Post-challenge update:</strong> We are finalising the dataset for a public release on <strong>Hugging Face</strong>. The link will be posted here once preparation is complete &mdash; stay tuned.
           </p>
           <p class="small muted">Figure 1 shows representative examples of the 13 WBC categories.</p>
 
@@ -365,17 +396,59 @@
     <!-- Awards -->
     <section id="awards">
       <div class="container">
-        <h2>Awards &amp; Prizes</h2>
+        <h2>Awards &amp; Winners</h2>
         <div class="card">
+          <p class="small muted" style="margin-top:0;">
+            Winners were announced at the WBCBench 2026 Challenge Session, ISBI 2026, London, UK on April 11, 2026.
+            From <strong>241 registered teams</strong> and <strong>101 valid submissions</strong>, 7 teams achieved macro-F1 &gt; 0.70
+            and the top team outperformed the ResNet-50 baseline by +14.2 macro-F1 points. Congratulations to all participants!
+          </p>
+
+          <div style="margin-top:18px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,rgba(251,191,36,.10),rgba(96,165,250,.06));border:1px solid rgba(251,191,36,.30);">
+            <h3 style="margin:0 0 6px;">🏆 First Prize — $800</h3>
+            <p style="margin:4px 0;"><strong>Team FDVTS_WBC</strong> &nbsp;·&nbsp; Macro-F1: <strong>0.777</strong></p>
+            <p class="small muted" style="margin:4px 0;">Fan Xiao, Zirui Chen, Jilan Xu, Junlin Hou — Fudan University · Nanjing Agricultural University · University of Oxford · HKUST</p>
+            <p class="small" style="margin:6px 0 2px;"><em>Foundation Model Enhanced Hierarchical Learning for White Blood Cell Classification</em></p>
+            <p class="small muted" style="margin:2px 0 0;">Method: Hierarchical ensemble of DinoBloom + DINOv3 foundation models, dedicated PLY binary classifier with exemplar matching, and pseudo-labelling self-training.</p>
+          </div>
+
+          <div style="margin-top:14px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,rgba(203,213,225,.10),rgba(96,165,250,.04));border:1px solid rgba(203,213,225,.25);">
+            <h3 style="margin:0 0 6px;">🥈 Second Prize — $600</h3>
+            <p style="margin:4px 0;"><strong>Team PathMedAI</strong> &nbsp;·&nbsp; Macro-F1: <strong>0.771</strong></p>
+            <p class="small muted" style="margin:4px 0;">Duc T. Nguyen, Hoang-Long Nguyen, Huy-Hieu Pham — VinUniversity, Hanoi, Vietnam (College of Engineering &amp; Computer Science · VinUni-Illinois Smart Health Center · Computer Vision and Medical AI Lab)</p>
+            <p class="small" style="margin:6px 0 2px;"><em>Synergizing Deep Learning and Biological Heuristics for Extreme Long-Tail White Blood Cell Classification</em></p>
+            <p class="small muted" style="margin:2px 0 0;">Method: 5-fold Swin-Small ensemble with MedSigLIP contrastive head, Pix2Pix GAN denoising, and geometric heuristic filters.</p>
+          </div>
+
+          <div style="margin-top:14px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,rgba(180,83,9,.10),rgba(96,165,250,.04));border:1px solid rgba(180,83,9,.25);">
+            <h3 style="margin:0 0 6px;">🥉 Third Prize — $500</h3>
+            <p style="margin:4px 0;"><strong>Team AIO-MHIL</strong> &nbsp;·&nbsp; Macro-F1: <strong>0.708</strong></p>
+            <p class="small muted" style="margin:4px 0;">Luu Le, Hoang-Loc Cao, Ha-Hieu Pham, Thanh-Huy Nguyen, Ulas Bagci — University of Technology HCMC · University of Science HCMC · VinUniversity · Carnegie Mellon University · Northwestern University</p>
+            <p class="small" style="margin:6px 0 2px;"><em>Robust White Blood Cell Classification with Stain-Normalized Decoupled Learning and Ensembling</em></p>
+            <p class="small muted" style="margin:2px 0 0;">Method: Two-stage decoupled training with ResNet-50/152 ensemble, Macenko stain normalisation, and 8&times; test-time augmentation.</p>
+          </div>
+
+          <div style="margin-top:14px;padding:14px 16px;border-radius:12px;background:linear-gradient(135deg,rgba(94,234,212,.10),rgba(96,165,250,.06));border:1px solid rgba(94,234,212,.30);">
+            <h3 style="margin:0 0 6px;">📝 Best Paper Award — $100</h3>
+            <p style="margin:4px 0;"><strong>Team PathMedAI</strong></p>
+            <p class="small muted" style="margin:4px 0;">Duc T. Nguyen, Hoang-Long Nguyen, Huy-Hieu Pham — VinUniversity, Hanoi, Vietnam</p>
+            <p class="small" style="margin:6px 0 0;"><em>Synergizing Deep Learning and Biological Heuristics for Extreme Long-Tail White Blood Cell Classification</em></p>
+          </div>
+
+          <h3 style="margin-top:24px;">Other Accepted Papers</h3>
           <ul>
-            <li>1st: <strong>🏆🏆🏆</strong> &nbsp; 2nd: <strong>🏆🏆</strong> &nbsp; 3rd: <strong>🏆</strong> &nbsp; (Prize amounts to be announced later)</li>
-            <li>Top five teams invited to present at <strong>ISBI 2026</strong>; winners announced at the venue.</li>
-          </ul>
-          <h3 class="small">Prize Eligibility</h3>
-          <ul>
-            <li>Submit executable code and trained models for verification.</li>
-            <li>Submit a quality paper describing methods and training strategy.</li>
-            <li>At least one team member presents in person at ISBI.</li>
+            <li>
+              <em>Multi-Stage Fine-Tuning of Pathology Foundation Models with Head-Diverse Ensembling for White Blood Cell Classification</em><br>
+              <span class="small muted">Antony Gitau, Martin Paulson, Bjørn-Jostein Singstad, Karl Thomas Hjelmervik, Ola Marius Lysaker, Veralia Gabriela Sanchez — University of South-Eastern Norway · Vestfold Hospital Trust</span>
+            </li>
+            <li style="margin-top:8px;">
+              <em>A Hierarchical Ensemble Inference Pipeline for Robust White Blood Cell Classification Under Domain Shifts</em><br>
+              <span class="small muted">Tingkwong Ng, Ruyi Dai, Hao Chen — The Hong Kong University of Science and Technology</span>
+            </li>
+            <li style="margin-top:8px;">
+              <em>Ensemble of Small Classifiers for Imbalanced White Blood Cell Classification</em><br>
+              <span class="small muted">Siddharth Srivastava, Adam Smith, Scott Brooks, Jack Bacon, Till Bretschneider — University of Warwick · Intelligent Imaging Innovations Ltd</span>
+            </li>
           </ul>
         </div>
       </div>
